@@ -1,0 +1,35 @@
+body {
+  margin: 0;
+  background-color: #0f172a;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  padding: 30px;
+}
+
+h1 {
+  text-align: center;
+  color: #38bdf8;
+  margin-bottom: 30px;
+}
+
+h2 {
+  color: #22c55e;
+  margin-bottom: 15px;
+}
+
+.card {
+  background-color: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.item {
+  background-color: #334155;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
